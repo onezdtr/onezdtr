@@ -19,16 +19,13 @@
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center"><a href="https://github.com/onezdtr/chouf">chouf</a></th>
-    <th width="50%" align="center"><a href="https://github.com/onezdtr/zerba">zerba</a></th>
+    <th align="center"><a href="https://github.com/onezdtr/chouf">chouf</a></th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/onezdtr/chouf"><img src="demos/chouf.gif" width="380" alt="chouf report: proof that a fake theme installer sent the AWS access keys and the SSH key to example.com, which programs read them, and what to do about it"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/onezdtr/zerba"><img src="demos/zerba.gif" width="380" alt="Three builds of zerba race on the same prompt: day 1 at 2.3 tokens/s, NEON with two threads at 39.7, int8 with SDOT at 66.3"></a></td>
+    <td align="center"><a href="https://github.com/onezdtr/chouf"><img src="demos/chouf.gif" width="600" alt="chouf report: proof that a fake theme installer sent the AWS access keys and the SSH key to example.com, which programs read them, and what to do about it"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center">Run any program in a throwaway sandbox full of bait secrets and see what it really does: which secrets it went after and which process read them (eBPF), where it connected, proof of what left the machine, the local network kept out of reach. An AI tester drives the program, sets off what it planted for later, and judges what it says against what it does. (Rust, C, eBPF, podman)<br><a href="https://onezdtr.github.io/chouf/">Website</a> · <a href="https://github.com/onezdtr/chouf">Code →</a></td>
-    <td width="50%" align="center">An LLM inference engine written from scratch, no ML library: hand-written tokenizer, Qwen2 decoder, NEON and int8 SDOT kernels, worker threads. Checked token for token against transformers, made faster every day: 2.3 → 65 tokens/s on an M1. (Rust)<br><a href="https://github.com/onezdtr/zerba">Code →</a></td>
+    <td align="center">Run any program in a throwaway sandbox full of bait secrets and see what it really does: which secrets it went after and which process read them (eBPF), where it connected, proof of what left the machine, the local network kept out of reach. An AI tester drives the program, sets off what it planted for later, and judges what it says against what it does. (Rust, C, eBPF, podman)<br><a href="https://onezdtr.github.io/chouf/">Website</a> · <a href="https://github.com/onezdtr/chouf">Code →</a></td>
   </tr>
 </table>
 
@@ -40,4 +37,4 @@
 <p align="center"><b>Tools &amp; infra</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=linux,fedora,git,github,sqlite&perline=15" alt="Linux, Fedora, Git, GitHub, SQLite" /></p>
 
-<p align="center">Also: eBPF · libbpf · systemd · DNS · Tailscale · LLM inference · NEON / SIMD · LLM agents · Gemini API · ntfy</p>
+<p align="center">Also: eBPF · libbpf · systemd · DNS · Tailscale · LLM agents · Gemini API · ntfy</p>
