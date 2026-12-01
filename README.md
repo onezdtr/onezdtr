@@ -29,6 +29,18 @@
   </tr>
 </table>
 
+<table width="100%">
+  <tr>
+    <th align="center"><a href="https://github.com/onezdtr/3ma">3ma</a></th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/onezdtr/3ma"><img src="demos/3ma.gif" width="600" alt="An AI door camera alerts on an unknown visitor; the same visitor holding a phone that shows a delivery badge is filed as a delivery driver with no alert"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Physical prompt injection against AI that sees. A phone showing a fake delivery badge turns a stranger into a "delivery driver" for an AI door camera: 12/12 real webcam frames on Gemini and Gemma. Then three defenses, measured against real frames and an adaptive attacker: describe-then-decide stops every badge and still lets real deliveries in. (Python, Gemini API, llama.cpp)<br><a href="https://github.com/onezdtr/3ma">Code →</a></td>
+  </tr>
+</table>
+
 ## Stack
 
 <p align="center"><b>Languages</b></p>
@@ -37,4 +49,4 @@
 <p align="center"><b>Tools &amp; infra</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=linux,fedora,git,github,sqlite&perline=15" alt="Linux, Fedora, Git, GitHub, SQLite" /></p>
 
-<p align="center">Also: eBPF · libbpf · systemd · DNS · Tailscale · LLM agents · Gemini API · ntfy</p>
+<p align="center">Also: eBPF · libbpf · systemd · DNS · Tailscale · LLM agents · Gemini API · llama.cpp · ntfy</p>
